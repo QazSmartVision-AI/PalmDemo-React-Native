@@ -138,7 +138,7 @@ If the license check fails, `Palm.create` rejects, and its `code` tells you why:
 - Node 22.11 or later, Xcode 16 or later, CocoaPods
 - An iPhone or iPad with iOS 16 or later
 
-The SDK runs on Android (arm64-v8a, armeabi-v7a, x86, x86_64), iOS devices (arm64) and the iOS Simulator (arm64 and x86_64). The x86 and x86_64 libraries have not been tested yet.
+The SDK runs on Android (arm64-v8a, armeabi-v7a, x86, x86_64), iOS devices (arm64) and the iOS Simulator (arm64 and x86_64).
 
 ## Build and run
 
