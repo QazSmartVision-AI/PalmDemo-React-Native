@@ -1,0 +1,17 @@
+{
+  "name": "react-native-qsvpalm",
+  "version": "1.0.0",
+  "description": "On-device palm recognition for React Native, on Android and iOS. Built on the Palm SDK.",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "react-native": "src/index.tsx",
+  "license": "SEE LICENSE",
+  "author": "QazSmartVision.AI <info@qazsmartvision.com>",
+  "peerDependencies": { "react": "*", "react-native": "*" },
+  "codegenConfig": {
+    "name": "QsvpalmSpec",
+    "type": "modules",
+    "jsSrcsDir": "src",
+    "android": { "javaPackageName": "ai.qazsmartvision.qsvpalm" }
+  }
+}
